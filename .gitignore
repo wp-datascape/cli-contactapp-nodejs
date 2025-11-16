@@ -1,0 +1,54 @@
+# Node.js
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Runtime and temp files
+*.log
+pids
+*.pid
+*.pid.lock
+tmp/
+temp/
+
+# Coverage and test output
+coverage/
+.nyc_output/
+
+# Build outputs
+dist/
+build/
+build/Release/
+
+# Dependency directories
+bower_components/
+jspm_packages/
+
+# Optional npm cache directory
+.npm
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Editor directories
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Project-specific: local data storage for contacts (do not commit user data)
+data/*.json
+# If you prefer ignoring the entire folder uncomment the next line
+# data/
+
+# Lockfiles (usually commit package-lock.json for deterministic installs)
+# Uncomment to ignore:
+# package-lock.json
+# yarn.lock
